@@ -6,6 +6,19 @@
 
 Musillion is a music trivia game built using Next.js and React. Players answer questions across different music genres and earn points based on the rarity of their answers. AI was used to support building the application and preparing the Terraform configurations.
 
+## Application screenshots
+
+Screenshots from the application running locally.
+
+### Home screen
+![Musillion home screen](screenshots/home.jpg)
+
+### Gameplay
+![Timed music trivia question](screenshots/gameplay.jpg)
+
+### Answer and scoring
+![Correct answer and rarity points](screenshots/scoring.jpg)
+
 ## Run locally
 
 ```bash
