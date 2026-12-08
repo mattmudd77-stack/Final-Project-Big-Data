@@ -1,0 +1,2869 @@
+[
+  {
+    "id": 100,
+    "genre": "rock",
+    "q": "Name a rock band formed in the 1960s.",
+    "answers": [
+      {
+        "name": "The Beatles",
+        "aliases": [
+          "The Beatles"
+        ],
+        "points": 10
+      },
+      {
+        "name": "The Rolling Stones",
+        "aliases": [
+          "The Rolling Stones"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Led Zeppelin",
+        "aliases": [
+          "Led Zeppelin"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Pink Floyd",
+        "aliases": [
+          "Pink Floyd"
+        ],
+        "points": 30
+      },
+      {
+        "name": "The Who",
+        "aliases": [
+          "The Who"
+        ],
+        "points": 30
+      },
+      {
+        "name": "The Doors",
+        "aliases": [
+          "The Doors"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Cream",
+        "aliases": [
+          "Cream"
+        ],
+        "points": 60
+      },
+      {
+        "name": "The Kinks",
+        "aliases": [
+          "The Kinks"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Deep Purple",
+        "aliases": [
+          "Deep Purple"
+        ],
+        "points": 85
+      },
+      {
+        "name": "The Band",
+        "aliases": [
+          "The Band"
+        ],
+        "points": 85
+      },
+      {
+        "name": "The Velvet Underground",
+        "aliases": [
+          "The Velvet Underground"
+        ],
+        "points": 100
+      },
+      {
+        "name": "The Stooges",
+        "aliases": [
+          "The Stooges"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 101,
+    "genre": "rock",
+    "q": "Name a rock guitarist born in Great Britain.",
+    "answers": [
+      {
+        "name": "Eric Clapton",
+        "aliases": [
+          "Eric Clapton"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Jimmy Page",
+        "aliases": [
+          "Jimmy Page"
+        ],
+        "points": 10
+      },
+      {
+        "name": "David Gilmour",
+        "aliases": [
+          "David Gilmour"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Brian May",
+        "aliases": [
+          "Brian May"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Mark Knopfler",
+        "aliases": [
+          "Mark Knopfler",
+          "Knopfler"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Keith Richards",
+        "aliases": [
+          "Keith Richards"
+        ],
+        "points": 10
+      },
+      {
+        "name": "George Harrison",
+        "aliases": [
+          "George Harrison"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Jeff Beck",
+        "aliases": [
+          "Jeff Beck"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Pete Townshend",
+        "aliases": [
+          "Pete Townshend"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Tony Iommi",
+        "aliases": [
+          "Tony Iommi"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Ritchie Blackmore",
+        "aliases": [
+          "Ritchie Blackmore"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Peter Green",
+        "aliases": [
+          "Peter Green"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Paul McCartney",
+        "aliases": [
+          "Paul McCartney"
+        ],
+        "points": 30
+      },
+      {
+        "name": "John Lennon",
+        "aliases": [
+          "John Lennon"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Slash",
+        "aliases": [
+          "Slash"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Andy Summers",
+        "aliases": [
+          "Andy Summers"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Mick Taylor",
+        "aliases": [
+          "Mick Taylor"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Ronnie Wood",
+        "aliases": [
+          "Ronnie Wood"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Steve Hackett",
+        "aliases": [
+          "Steve Hackett"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Steve Howe",
+        "aliases": [
+          "Steve Howe"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Robert Fripp",
+        "aliases": [
+          "Robert Fripp"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Richard Thompson",
+        "aliases": [
+          "Richard Thompson"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Robin Trower",
+        "aliases": [
+          "Robin Trower"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Alvin Lee",
+        "aliases": [
+          "Alvin Lee"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Mick Ronson",
+        "aliases": [
+          "Mick Ronson"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Paul Kossoff",
+        "aliases": [
+          "Paul Kossoff"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Peter Frampton",
+        "aliases": [
+          "Peter Frampton"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Steve Jones",
+        "aliases": [
+          "Steve Jones"
+        ],
+        "points": 60
+      },
+      {
+        "name": "John Squire",
+        "aliases": [
+          "John Squire"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Johnny Marr",
+        "aliases": [
+          "Johnny Marr"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Bernard Butler",
+        "aliases": [
+          "Bernard Butler"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Graham Coxon",
+        "aliases": [
+          "Graham Coxon"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Noel Gallagher",
+        "aliases": [
+          "Noel Gallagher"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Alex Turner",
+        "aliases": [
+          "Alex Turner"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Matt Bellamy",
+        "aliases": [
+          "Matt Bellamy"
+        ],
+        "points": 60
+      },
+      {
+        "name": "James Dean Bradfield",
+        "aliases": [
+          "James Dean Bradfield"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Phil Collen",
+        "aliases": [
+          "Phil Collen"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Martin Barre",
+        "aliases": [
+          "Martin Barre"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Dave Davies",
+        "aliases": [
+          "Dave Davies"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Hank Marvin",
+        "aliases": [
+          "Hank Marvin"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Tony Hicks",
+        "aliases": [
+          "Tony Hicks"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Mick Ralphs",
+        "aliases": [
+          "Mick Ralphs"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Andy Powell",
+        "aliases": [
+          "Andy Powell"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Ted Turner",
+        "aliases": [
+          "Ted Turner"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Janick Gers",
+        "aliases": [
+          "Janick Gers"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Adrian Smith",
+        "aliases": [
+          "Adrian Smith"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Dave Murray",
+        "aliases": [
+          "Dave Murray"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Glenn Tipton",
+        "aliases": [
+          "Glenn Tipton"
+        ],
+        "points": 85
+      },
+      {
+        "name": "K. K. Downing",
+        "aliases": [
+          "K. K. Downing",
+          "KK Downing"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Steve Rothery",
+        "aliases": [
+          "Steve Rothery"
+        ],
+        "points": 85
+      },
+      {
+        "name": "John McGeoch",
+        "aliases": [
+          "John McGeoch"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Billy Duffy",
+        "aliases": [
+          "Billy Duffy"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Will Sergeant",
+        "aliases": [
+          "Will Sergeant"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Geordie Walker",
+        "aliases": [
+          "Geordie Walker"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Steve Hillage",
+        "aliases": [
+          "Steve Hillage"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Bill Nelson",
+        "aliases": [
+          "Bill Nelson"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Chris Spedding",
+        "aliases": [
+          "Chris Spedding"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Albert Lee",
+        "aliases": [
+          "Albert Lee"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Big Jim Sullivan",
+        "aliases": [
+          "Big Jim Sullivan"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Ollie Halsall",
+        "aliases": [
+          "Ollie Halsall"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Mick Box",
+        "aliases": [
+          "Mick Box"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Dave Clempson",
+        "aliases": [
+          "Dave Clempson",
+          "Clem Clempson"
+        ],
+        "points": 100
+      },
+      {
+        "name": "John Du Cann",
+        "aliases": [
+          "John Du Cann"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 102,
+    "genre": "rock",
+    "q": "Name a rock band with a female lead singer.",
+    "answers": [
+      {
+        "name": "Fleetwood Mac",
+        "aliases": [
+          "Fleetwood Mac"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Heart",
+        "aliases": [
+          "Heart"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Blondie",
+        "aliases": [
+          "Blondie"
+        ],
+        "points": 30
+      },
+      {
+        "name": "The Cranberries",
+        "aliases": [
+          "The Cranberries"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Paramore",
+        "aliases": [
+          "Paramore"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Evanescence",
+        "aliases": [
+          "Evanescence"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Garbage",
+        "aliases": [
+          "Garbage"
+        ],
+        "points": 85
+      },
+      {
+        "name": "No Doubt",
+        "aliases": [
+          "No Doubt"
+        ],
+        "points": 85
+      },
+      {
+        "name": "The Pretenders",
+        "aliases": [
+          "The Pretenders"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Siouxsie and the Banshees",
+        "aliases": [
+          "Siouxsie and the Banshees"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 103,
+    "genre": "rock",
+    "q": "Name a rock band from Canada.",
+    "answers": [
+      {
+        "name": "Rush",
+        "aliases": [
+          "Rush"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Nickelback",
+        "aliases": [
+          "Nickelback"
+        ],
+        "points": 30
+      },
+      {
+        "name": "The Guess Who",
+        "aliases": [
+          "The Guess Who"
+        ],
+        "points": 30
+      },
+      {
+        "name": "The Tragically Hip",
+        "aliases": [
+          "The Tragically Hip"
+        ],
+        "points": 60
+      },
+      {
+        "name": "April Wine",
+        "aliases": [
+          "April Wine"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Triumph",
+        "aliases": [
+          "Triumph"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Loverboy",
+        "aliases": [
+          "Loverboy"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Our Lady Peace",
+        "aliases": [
+          "Our Lady Peace"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Sloan",
+        "aliases": [
+          "Sloan"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 104,
+    "genre": "rock",
+    "q": "Name a rock band formed in the 1990s.",
+    "answers": [
+      {
+        "name": "Foo Fighters",
+        "aliases": [
+          "Foo Fighters"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Coldplay",
+        "aliases": [
+          "Coldplay"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Oasis",
+        "aliases": [
+          "Oasis"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Muse",
+        "aliases": [
+          "Muse"
+        ],
+        "points": 60
+      },
+      {
+        "name": "The White Stripes",
+        "aliases": [
+          "The White Stripes"
+        ],
+        "points": 60
+      },
+      {
+        "name": "The Strokes",
+        "aliases": [
+          "The Strokes"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Queens of the Stone Age",
+        "aliases": [
+          "Queens of the Stone Age"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Placebo",
+        "aliases": [
+          "Placebo"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 105,
+    "genre": "rock",
+    "q": "Name a musician who played at Woodstock in 1969.",
+    "answers": [
+      {
+        "name": "Jimi Hendrix",
+        "aliases": [
+          "Jimi Hendrix"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Janis Joplin",
+        "aliases": [
+          "Janis Joplin"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Carlos Santana",
+        "aliases": [
+          "Carlos Santana"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Joe Cocker",
+        "aliases": [
+          "Joe Cocker"
+        ],
+        "points": 30
+      },
+      {
+        "name": "John Fogerty",
+        "aliases": [
+          "John Fogerty"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Pete Townshend",
+        "aliases": [
+          "Pete Townshend"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Richie Havens",
+        "aliases": [
+          "Richie Havens"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Arlo Guthrie",
+        "aliases": [
+          "Arlo Guthrie"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Melanie",
+        "aliases": [
+          "Melanie"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Tim Hardin",
+        "aliases": [
+          "Tim Hardin"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 106,
+    "genre": "rock",
+    "q": "Name a rock band named after an animal.",
+    "answers": [
+      {
+        "name": "Eagles",
+        "aliases": [
+          "Eagles",
+          "The Eagles"
+        ],
+        "points": 10
+      },
+      {
+        "name": "The Animals",
+        "aliases": [
+          "The Animals"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Def Leppard",
+        "aliases": [
+          "Def Leppard"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Scorpions",
+        "aliases": [
+          "Scorpions"
+        ],
+        "points": 30
+      },
+      {
+        "name": "The Byrds",
+        "aliases": [
+          "The Byrds"
+        ],
+        "points": 60
+      },
+      {
+        "name": "The Turtles",
+        "aliases": [
+          "The Turtles"
+        ],
+        "points": 60
+      },
+      {
+        "name": "The Monkees",
+        "aliases": [
+          "The Monkees"
+        ],
+        "points": 85
+      },
+      {
+        "name": "The Black Crowes",
+        "aliases": [
+          "The Black Crowes"
+        ],
+        "points": 85
+      },
+      {
+        "name": "The Yardbirds",
+        "aliases": [
+          "The Yardbirds"
+        ],
+        "points": 100
+      },
+      {
+        "name": "The Stray Cats",
+        "aliases": [
+          "The Stray Cats"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 110,
+    "genre": "country",
+    "q": "Name a country singer from Texas.",
+    "answers": [
+      {
+        "name": "Willie Nelson",
+        "aliases": [
+          "Willie Nelson"
+        ],
+        "points": 10
+      },
+      {
+        "name": "George Strait",
+        "aliases": [
+          "George Strait"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Kenny Rogers",
+        "aliases": [
+          "Kenny Rogers"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Miranda Lambert",
+        "aliases": [
+          "Miranda Lambert"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Waylon Jennings",
+        "aliases": [
+          "Waylon Jennings"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Kris Kristofferson",
+        "aliases": [
+          "Kris Kristofferson"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Tanya Tucker",
+        "aliases": [
+          "Tanya Tucker"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Clint Black",
+        "aliases": [
+          "Clint Black"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Pat Green",
+        "aliases": [
+          "Pat Green"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Robert Earl Keen",
+        "aliases": [
+          "Robert Earl Keen"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 111,
+    "genre": "country",
+    "q": "Name a female country singer.",
+    "answers": [
+      {
+        "name": "Dolly Parton",
+        "aliases": [
+          "Dolly Parton"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Carrie Underwood",
+        "aliases": [
+          "Carrie Underwood"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Reba McEntire",
+        "aliases": [
+          "Reba McEntire"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Shania Twain",
+        "aliases": [
+          "Shania Twain"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Miranda Lambert",
+        "aliases": [
+          "Miranda Lambert"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Loretta Lynn",
+        "aliases": [
+          "Loretta Lynn"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Patsy Cline",
+        "aliases": [
+          "Patsy Cline"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Tammy Wynette",
+        "aliases": [
+          "Tammy Wynette"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Emmylou Harris",
+        "aliases": [
+          "Emmylou Harris"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Connie Smith",
+        "aliases": [
+          "Connie Smith"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 112,
+    "genre": "country",
+    "q": "Name a country music duo.",
+    "answers": [
+      {
+        "name": "Brooks & Dunn",
+        "aliases": [
+          "Brooks & Dunn",
+          "Brooks and Dunn"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Florida Georgia Line",
+        "aliases": [
+          "Florida Georgia Line"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Dan + Shay",
+        "aliases": [
+          "Dan + Shay",
+          "Dan and Shay"
+        ],
+        "points": 30
+      },
+      {
+        "name": "The Judds",
+        "aliases": [
+          "The Judds"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Big & Rich",
+        "aliases": [
+          "Big & Rich",
+          "Big and Rich"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Montgomery Gentry",
+        "aliases": [
+          "Montgomery Gentry"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Sugarland",
+        "aliases": [
+          "Sugarland"
+        ],
+        "points": 85
+      },
+      {
+        "name": "The Bellamy Brothers",
+        "aliases": [
+          "The Bellamy Brothers"
+        ],
+        "points": 100
+      },
+      {
+        "name": "The Louvin Brothers",
+        "aliases": [
+          "The Louvin Brothers"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 113,
+    "genre": "country",
+    "q": "Name a member of the Highwaymen country supergroup.",
+    "answers": [
+      {
+        "name": "Johnny Cash",
+        "aliases": [
+          "Johnny Cash"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Willie Nelson",
+        "aliases": [
+          "Willie Nelson"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Waylon Jennings",
+        "aliases": [
+          "Waylon Jennings"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Kris Kristofferson",
+        "aliases": [
+          "Kris Kristofferson"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 114,
+    "genre": "country",
+    "q": "Name a song recorded by Johnny Cash.",
+    "answers": [
+      {
+        "name": "Ring of Fire",
+        "aliases": [
+          "Ring of Fire"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Folsom Prison Blues",
+        "aliases": [
+          "Folsom Prison Blues"
+        ],
+        "points": 10
+      },
+      {
+        "name": "I Walk the Line",
+        "aliases": [
+          "I Walk the Line"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Hurt",
+        "aliases": [
+          "Hurt"
+        ],
+        "points": 30
+      },
+      {
+        "name": "A Boy Named Sue",
+        "aliases": [
+          "A Boy Named Sue"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Man in Black",
+        "aliases": [
+          "Man in Black"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Jackson",
+        "aliases": [
+          "Jackson"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Big River",
+        "aliases": [
+          "Big River"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Get Rhythm",
+        "aliases": [
+          "Get Rhythm"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Five Feet High and Rising",
+        "aliases": [
+          "Five Feet High and Rising"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 115,
+    "genre": "country",
+    "q": "Name a country singer born in Tennessee.",
+    "answers": [
+      {
+        "name": "Dolly Parton",
+        "aliases": [
+          "Dolly Parton"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Kenny Chesney",
+        "aliases": [
+          "Kenny Chesney"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Morgan Wallen",
+        "aliases": [
+          "Morgan Wallen"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Miley Cyrus",
+        "aliases": [
+          "Miley Cyrus"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Kitty Wells",
+        "aliases": [
+          "Kitty Wells"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Roy Acuff",
+        "aliases": [
+          "Roy Acuff"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Eddy Arnold",
+        "aliases": [
+          "Eddy Arnold"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Dottie West",
+        "aliases": [
+          "Dottie West"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 116,
+    "genre": "country",
+    "q": "Name a country band or group.",
+    "answers": [
+      {
+        "name": "Alabama",
+        "aliases": [
+          "Alabama"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Zac Brown Band",
+        "aliases": [
+          "Zac Brown Band"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Rascal Flatts",
+        "aliases": [
+          "Rascal Flatts"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Lady A",
+        "aliases": [
+          "Lady A",
+          "Lady Antebellum"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Little Big Town",
+        "aliases": [
+          "Little Big Town"
+        ],
+        "points": 60
+      },
+      {
+        "name": "The Chicks",
+        "aliases": [
+          "The Chicks",
+          "Dixie Chicks"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Old Dominion",
+        "aliases": [
+          "Old Dominion"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Diamond Rio",
+        "aliases": [
+          "Diamond Rio"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Restless Heart",
+        "aliases": [
+          "Restless Heart"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Asleep at the Wheel",
+        "aliases": [
+          "Asleep at the Wheel"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 120,
+    "genre": "rap",
+    "q": "Name a rapper from New York City.",
+    "answers": [
+      {
+        "name": "Jay-Z",
+        "aliases": [
+          "Jay-Z",
+          "Jay Z"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Notorious B.I.G.",
+        "aliases": [
+          "Notorious B.I.G.",
+          "Biggie"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Nas",
+        "aliases": [
+          "Nas"
+        ],
+        "points": 30
+      },
+      {
+        "name": "50 Cent",
+        "aliases": [
+          "50 Cent"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Nicki Minaj",
+        "aliases": [
+          "Nicki Minaj"
+        ],
+        "points": 60
+      },
+      {
+        "name": "LL Cool J",
+        "aliases": [
+          "LL Cool J"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Busta Rhymes",
+        "aliases": [
+          "Busta Rhymes"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Rakim",
+        "aliases": [
+          "Rakim"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Big Daddy Kane",
+        "aliases": [
+          "Big Daddy Kane"
+        ],
+        "points": 100
+      },
+      {
+        "name": "KRS-One",
+        "aliases": [
+          "KRS-One"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 121,
+    "genre": "rap",
+    "q": "Name a member of Wu-Tang Clan.",
+    "answers": [
+      {
+        "name": "Method Man",
+        "aliases": [
+          "Method Man"
+        ],
+        "points": 10
+      },
+      {
+        "name": "RZA",
+        "aliases": [
+          "RZA"
+        ],
+        "points": 10
+      },
+      {
+        "name": "GZA",
+        "aliases": [
+          "GZA"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Ol' Dirty Bastard",
+        "aliases": [
+          "Ol' Dirty Bastard",
+          "ODB"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Ghostface Killah",
+        "aliases": [
+          "Ghostface Killah"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Raekwon",
+        "aliases": [
+          "Raekwon"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Inspectah Deck",
+        "aliases": [
+          "Inspectah Deck"
+        ],
+        "points": 85
+      },
+      {
+        "name": "U-God",
+        "aliases": [
+          "U-God"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Masta Killa",
+        "aliases": [
+          "Masta Killa"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Cappadonna",
+        "aliases": [
+          "Cappadonna"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 122,
+    "genre": "rap",
+    "q": "Name a rapper from Atlanta.",
+    "answers": [
+      {
+        "name": "Future",
+        "aliases": [
+          "Future"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Ludacris",
+        "aliases": [
+          "Ludacris"
+        ],
+        "points": 10
+      },
+      {
+        "name": "T.I.",
+        "aliases": [
+          "T.I."
+        ],
+        "points": 30
+      },
+      {
+        "name": "21 Savage",
+        "aliases": [
+          "21 Savage"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Young Thug",
+        "aliases": [
+          "Young Thug"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Lil Baby",
+        "aliases": [
+          "Lil Baby"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Gucci Mane",
+        "aliases": [
+          "Gucci Mane"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Andre 3000",
+        "aliases": [
+          "Andre 3000"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Big Boi",
+        "aliases": [
+          "Big Boi"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Killer Mike",
+        "aliases": [
+          "Killer Mike"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 123,
+    "genre": "rap",
+    "q": "Name a female rapper.",
+    "answers": [
+      {
+        "name": "Nicki Minaj",
+        "aliases": [
+          "Nicki Minaj"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Cardi B",
+        "aliases": [
+          "Cardi B"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Megan Thee Stallion",
+        "aliases": [
+          "Megan Thee Stallion"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Missy Elliott",
+        "aliases": [
+          "Missy Elliott"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Lauryn Hill",
+        "aliases": [
+          "Lauryn Hill"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Queen Latifah",
+        "aliases": [
+          "Queen Latifah"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Lil Kim",
+        "aliases": [
+          "Lil Kim"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Eve",
+        "aliases": [
+          "Eve"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Da Brat",
+        "aliases": [
+          "Da Brat"
+        ],
+        "points": 100
+      },
+      {
+        "name": "MC Lyte",
+        "aliases": [
+          "MC Lyte"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 124,
+    "genre": "rap",
+    "q": "Name a hip-hop group.",
+    "answers": [
+      {
+        "name": "N.W.A.",
+        "aliases": [
+          "N.W.A.",
+          "NWA"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Wu-Tang Clan",
+        "aliases": [
+          "Wu-Tang Clan"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Outkast",
+        "aliases": [
+          "Outkast"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Run-DMC",
+        "aliases": [
+          "Run-DMC"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Public Enemy",
+        "aliases": [
+          "Public Enemy"
+        ],
+        "points": 60
+      },
+      {
+        "name": "A Tribe Called Quest",
+        "aliases": [
+          "A Tribe Called Quest"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Beastie Boys",
+        "aliases": [
+          "Beastie Boys"
+        ],
+        "points": 85
+      },
+      {
+        "name": "De La Soul",
+        "aliases": [
+          "De La Soul"
+        ],
+        "points": 85
+      },
+      {
+        "name": "The Roots",
+        "aliases": [
+          "The Roots"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Mobb Deep",
+        "aliases": [
+          "Mobb Deep"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 125,
+    "genre": "rap",
+    "q": "Name a studio album by Eminem.",
+    "answers": [
+      {
+        "name": "The Marshall Mathers LP",
+        "aliases": [
+          "The Marshall Mathers LP"
+        ],
+        "points": 10
+      },
+      {
+        "name": "The Slim Shady LP",
+        "aliases": [
+          "The Slim Shady LP"
+        ],
+        "points": 10
+      },
+      {
+        "name": "The Eminem Show",
+        "aliases": [
+          "The Eminem Show"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Recovery",
+        "aliases": [
+          "Recovery"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Encore",
+        "aliases": [
+          "Encore"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Relapse",
+        "aliases": [
+          "Relapse"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Kamikaze",
+        "aliases": [
+          "Kamikaze"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Revival",
+        "aliases": [
+          "Revival"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Music to Be Murdered By",
+        "aliases": [
+          "Music to Be Murdered By"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Infinite",
+        "aliases": [
+          "Infinite"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 126,
+    "genre": "rap",
+    "q": "Name a rapper from California.",
+    "answers": [
+      {
+        "name": "Snoop Dogg",
+        "aliases": [
+          "Snoop Dogg"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Kendrick Lamar",
+        "aliases": [
+          "Kendrick Lamar"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Dr. Dre",
+        "aliases": [
+          "Dr. Dre"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Ice Cube",
+        "aliases": [
+          "Ice Cube"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Eazy-E",
+        "aliases": [
+          "Eazy-E"
+        ],
+        "points": 60
+      },
+      {
+        "name": "The Game",
+        "aliases": [
+          "The Game"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Tyler the Creator",
+        "aliases": [
+          "Tyler the Creator"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Ice-T",
+        "aliases": [
+          "Ice-T"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Too Short",
+        "aliases": [
+          "Too Short"
+        ],
+        "points": 100
+      },
+      {
+        "name": "E-40",
+        "aliases": [
+          "E-40"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 130,
+    "genre": "pop",
+    "q": "Name a member of the Spice Girls.",
+    "answers": [
+      {
+        "name": "Victoria Beckham",
+        "aliases": [
+          "Victoria Beckham",
+          "Posh Spice"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Melanie Brown",
+        "aliases": [
+          "Melanie Brown",
+          "Mel B",
+          "Scary Spice"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Emma Bunton",
+        "aliases": [
+          "Emma Bunton",
+          "Baby Spice"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Geri Halliwell",
+        "aliases": [
+          "Geri Halliwell",
+          "Ginger Spice"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Melanie Chisholm",
+        "aliases": [
+          "Melanie Chisholm",
+          "Mel C",
+          "Sporty Spice"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 131,
+    "genre": "pop",
+    "q": "Name a pop singer from Canada.",
+    "answers": [
+      {
+        "name": "Justin Bieber",
+        "aliases": [
+          "Justin Bieber"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Celine Dion",
+        "aliases": [
+          "Celine Dion"
+        ],
+        "points": 30
+      },
+      {
+        "name": "The Weeknd",
+        "aliases": [
+          "The Weeknd"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Shawn Mendes",
+        "aliases": [
+          "Shawn Mendes"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Avril Lavigne",
+        "aliases": [
+          "Avril Lavigne"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Carly Rae Jepsen",
+        "aliases": [
+          "Carly Rae Jepsen"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Nelly Furtado",
+        "aliases": [
+          "Nelly Furtado"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Alessia Cara",
+        "aliases": [
+          "Alessia Cara"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Michael Buble",
+        "aliases": [
+          "Michael Buble"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 132,
+    "genre": "pop",
+    "q": "Name a member of One Direction.",
+    "answers": [
+      {
+        "name": "Harry Styles",
+        "aliases": [
+          "Harry Styles"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Zayn Malik",
+        "aliases": [
+          "Zayn Malik"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Niall Horan",
+        "aliases": [
+          "Niall Horan"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Liam Payne",
+        "aliases": [
+          "Liam Payne"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Louis Tomlinson",
+        "aliases": [
+          "Louis Tomlinson"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 133,
+    "genre": "pop",
+    "q": "Name a studio album by Taylor Swift.",
+    "answers": [
+      {
+        "name": "1989",
+        "aliases": [
+          "1989"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Red",
+        "aliases": [
+          "Red"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Fearless",
+        "aliases": [
+          "Fearless"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Reputation",
+        "aliases": [
+          "Reputation"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Lover",
+        "aliases": [
+          "Lover"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Midnights",
+        "aliases": [
+          "Midnights"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Folklore",
+        "aliases": [
+          "Folklore"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Evermore",
+        "aliases": [
+          "Evermore"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Speak Now",
+        "aliases": [
+          "Speak Now"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Taylor Swift",
+        "aliases": [
+          "Taylor Swift"
+        ],
+        "points": 100
+      },
+      {
+        "name": "The Tortured Poets Department",
+        "aliases": [
+          "The Tortured Poets Department"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 134,
+    "genre": "pop",
+    "q": "Name a pop group from the United Kingdom.",
+    "answers": [
+      {
+        "name": "Spice Girls",
+        "aliases": [
+          "Spice Girls"
+        ],
+        "points": 10
+      },
+      {
+        "name": "One Direction",
+        "aliases": [
+          "One Direction"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Take That",
+        "aliases": [
+          "Take That"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Little Mix",
+        "aliases": [
+          "Little Mix"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Wham!",
+        "aliases": [
+          "Wham!"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Pet Shop Boys",
+        "aliases": [
+          "Pet Shop Boys"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Girls Aloud",
+        "aliases": [
+          "Girls Aloud"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Sugababes",
+        "aliases": [
+          "Sugababes"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Steps",
+        "aliases": [
+          "Steps"
+        ],
+        "points": 100
+      },
+      {
+        "name": "S Club 7",
+        "aliases": [
+          "S Club 7"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 135,
+    "genre": "pop",
+    "q": "Name a song recorded by Michael Jackson.",
+    "answers": [
+      {
+        "name": "Billie Jean",
+        "aliases": [
+          "Billie Jean"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Thriller",
+        "aliases": [
+          "Thriller"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Beat It",
+        "aliases": [
+          "Beat It"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Smooth Criminal",
+        "aliases": [
+          "Smooth Criminal"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Bad",
+        "aliases": [
+          "Bad"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Man in the Mirror",
+        "aliases": [
+          "Man in the Mirror"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Black or White",
+        "aliases": [
+          "Black or White"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Dirty Diana",
+        "aliases": [
+          "Dirty Diana"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Human Nature",
+        "aliases": [
+          "Human Nature"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Liberian Girl",
+        "aliases": [
+          "Liberian Girl"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 136,
+    "genre": "pop",
+    "q": "Name a female pop singer born in the 1980s.",
+    "answers": [
+      {
+        "name": "Taylor Swift",
+        "aliases": [
+          "Taylor Swift"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Lady Gaga",
+        "aliases": [
+          "Lady Gaga"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Rihanna",
+        "aliases": [
+          "Rihanna"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Beyonce",
+        "aliases": [
+          "Beyonce"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Britney Spears",
+        "aliases": [
+          "Britney Spears"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Katy Perry",
+        "aliases": [
+          "Katy Perry"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Adele",
+        "aliases": [
+          "Adele"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Christina Aguilera",
+        "aliases": [
+          "Christina Aguilera"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Kesha",
+        "aliases": [
+          "Kesha"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 140,
+    "genre": "blues",
+    "q": "Name a blues guitarist.",
+    "answers": [
+      {
+        "name": "B.B. King",
+        "aliases": [
+          "B.B. King",
+          "BB King"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Stevie Ray Vaughan",
+        "aliases": [
+          "Stevie Ray Vaughan",
+          "SRV"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Muddy Waters",
+        "aliases": [
+          "Muddy Waters"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Robert Johnson",
+        "aliases": [
+          "Robert Johnson"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Buddy Guy",
+        "aliases": [
+          "Buddy Guy"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Albert King",
+        "aliases": [
+          "Albert King"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Freddie King",
+        "aliases": [
+          "Freddie King"
+        ],
+        "points": 85
+      },
+      {
+        "name": "T-Bone Walker",
+        "aliases": [
+          "T-Bone Walker"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Otis Rush",
+        "aliases": [
+          "Otis Rush"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Magic Sam",
+        "aliases": [
+          "Magic Sam"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 141,
+    "genre": "blues",
+    "q": "Name a blues musician known for playing harmonica.",
+    "answers": [
+      {
+        "name": "Little Walter",
+        "aliases": [
+          "Little Walter"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Sonny Boy Williamson II",
+        "aliases": [
+          "Sonny Boy Williamson II"
+        ],
+        "points": 30
+      },
+      {
+        "name": "James Cotton",
+        "aliases": [
+          "James Cotton"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Junior Wells",
+        "aliases": [
+          "Junior Wells"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Big Walter Horton",
+        "aliases": [
+          "Big Walter Horton"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Sonny Terry",
+        "aliases": [
+          "Sonny Terry"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Carey Bell",
+        "aliases": [
+          "Carey Bell"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Charlie Musselwhite",
+        "aliases": [
+          "Charlie Musselwhite"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Billy Boy Arnold",
+        "aliases": [
+          "Billy Boy Arnold"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 142,
+    "genre": "blues",
+    "q": "Name a female blues singer.",
+    "answers": [
+      {
+        "name": "Bessie Smith",
+        "aliases": [
+          "Bessie Smith"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Etta James",
+        "aliases": [
+          "Etta James"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Ma Rainey",
+        "aliases": [
+          "Ma Rainey"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Koko Taylor",
+        "aliases": [
+          "Koko Taylor"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Big Mama Thornton",
+        "aliases": [
+          "Big Mama Thornton"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Memphis Minnie",
+        "aliases": [
+          "Memphis Minnie"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Sippie Wallace",
+        "aliases": [
+          "Sippie Wallace"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Victoria Spivey",
+        "aliases": [
+          "Victoria Spivey"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Ida Cox",
+        "aliases": [
+          "Ida Cox"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 143,
+    "genre": "blues",
+    "q": "Name a song recorded by Robert Johnson.",
+    "answers": [
+      {
+        "name": "Cross Road Blues",
+        "aliases": [
+          "Cross Road Blues",
+          "Crossroads"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Sweet Home Chicago",
+        "aliases": [
+          "Sweet Home Chicago"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Love in Vain",
+        "aliases": [
+          "Love in Vain"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Hellhound on My Trail",
+        "aliases": [
+          "Hellhound on My Trail"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Me and the Devil Blues",
+        "aliases": [
+          "Me and the Devil Blues"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Traveling Riverside Blues",
+        "aliases": [
+          "Traveling Riverside Blues"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Come On in My Kitchen",
+        "aliases": [
+          "Come On in My Kitchen"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Terraplane Blues",
+        "aliases": [
+          "Terraplane Blues"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 144,
+    "genre": "blues",
+    "q": "Name a blues musician born in Mississippi.",
+    "answers": [
+      {
+        "name": "B.B. King",
+        "aliases": [
+          "B.B. King",
+          "BB King"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Muddy Waters",
+        "aliases": [
+          "Muddy Waters"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Robert Johnson",
+        "aliases": [
+          "Robert Johnson"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Howlin' Wolf",
+        "aliases": [
+          "Howlin' Wolf"
+        ],
+        "points": 60
+      },
+      {
+        "name": "John Lee Hooker",
+        "aliases": [
+          "John Lee Hooker"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Elmore James",
+        "aliases": [
+          "Elmore James"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Son House",
+        "aliases": [
+          "Son House"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Mississippi John Hurt",
+        "aliases": [
+          "Mississippi John Hurt"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Skip James",
+        "aliases": [
+          "Skip James"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 145,
+    "genre": "blues",
+    "q": "Name a blues guitarist with King in their stage name.",
+    "answers": [
+      {
+        "name": "B.B. King",
+        "aliases": [
+          "B.B. King",
+          "BB King"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Albert King",
+        "aliases": [
+          "Albert King"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Freddie King",
+        "aliases": [
+          "Freddie King"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Earl King",
+        "aliases": [
+          "Earl King"
+        ],
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": 146,
+    "genre": "blues",
+    "q": "Name a musician associated with Chicago blues.",
+    "answers": [
+      {
+        "name": "Muddy Waters",
+        "aliases": [
+          "Muddy Waters"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Howlin' Wolf",
+        "aliases": [
+          "Howlin' Wolf"
+        ],
+        "points": 10
+      },
+      {
+        "name": "Buddy Guy",
+        "aliases": [
+          "Buddy Guy"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Little Walter",
+        "aliases": [
+          "Little Walter"
+        ],
+        "points": 30
+      },
+      {
+        "name": "Willie Dixon",
+        "aliases": [
+          "Willie Dixon"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Junior Wells",
+        "aliases": [
+          "Junior Wells"
+        ],
+        "points": 60
+      },
+      {
+        "name": "Otis Rush",
+        "aliases": [
+          "Otis Rush"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Magic Sam",
+        "aliases": [
+          "Magic Sam"
+        ],
+        "points": 85
+      },
+      {
+        "name": "Jimmy Rogers",
+        "aliases": [
+          "Jimmy Rogers"
+        ],
+        "points": 100
+      },
+      {
+        "name": "Eddie Taylor",
+        "aliases": [
+          "Eddie Taylor"
+        ],
+        "points": 100
+      }
+    ]
+  }
+]

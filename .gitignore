@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.env*
+
+
+# Cloud build and private Terraform artifacts
+build/
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+.DS_Store

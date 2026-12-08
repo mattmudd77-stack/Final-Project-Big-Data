@@ -1,0 +1,1 @@
+import './style.css'; export const metadata={title:'Musillion | Daily Music Trivia',description:'Rare answers. Real music knowledge.'}; export default function Layout({children}){return <html lang="en"><body>{children}</body></html>}
